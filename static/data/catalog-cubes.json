@@ -1214,7 +1214,7 @@
       "Schema": [
         "Orange",
         "Green",
-        "Red", 
+        "Red",
         "Blue",
         "White",
         "Yellow",
@@ -1837,6 +1837,82 @@
       "Stickers": "No",
       "ZoomFace": true,
       "Date": "10 Dic, 2025"
+    },
+    {
+      "Name": "Tetris",
+      "Brand": "Rubik",
+      "Group": "3x3x3",
+      "Shape": "Cube",
+      "Color": "Custom Face",
+      "Schema": [
+        "Front",
+        "Left",
+        "Right",
+        "Back",
+        "Upper",
+        "Down"
+      ],
+      "Stickers": "No",
+      "ZoomFace": true,
+      "Date": "30 Dic, 2026"
+    },
+    {
+      "Name": "Morphegg White",
+      "Brand": "Mefferts",
+      "Group": "3x3x3",
+      "Shape": "Egg",
+      "Color": "White",
+      "Stickers": "No",
+      "Date": "30 Dic, 2026"
+    },
+    {
+      "Name": "Christmas 2026",
+      "Brand": "Flying Tiger",
+      "Group": "3x3x3",
+      "Shape": "Cube",
+      "Color": "Custom Face",
+      "Schema": [
+        "Santa Claus",
+        "Cat",
+        "Nutcracker",
+        "Gingerbread Doll",
+        "Penguin",
+        "Snowman"
+      ],
+      "Stickers": "No",
+      "ZoomFace": true,
+      "Date": "30 Dec, 2026"
+    },
+    {
+      "Name": "Dots",
+      "Brand": "Flying Tiger",
+      "Group": "3x3x3",
+      "Shape": "Cube",
+      "Color": "Western Schema",
+      "Schema": [
+        "Orange",
+        "Green",
+        "Red",
+        "Blue",
+        "White",
+        "Yellow"
+      ],
+      "Stickers": "Yes",
+      "Base": "Transparent",
+      "Texture": "Dots",
+      "Date": "30 Dic, 2026"
+    },
+    {
+      "Name": "Ufo",
+      "Brand": "FanXin",
+      "Group": "3x3x3",
+      "Shape": "Ufo",
+      "Color": "Blue and Grey",
+      "Schema": [
+        "Blue",
+        "Grey"
+      ],
+      "Date": "30 Dec, 2026"
     }
   ],
   "Categories": {
